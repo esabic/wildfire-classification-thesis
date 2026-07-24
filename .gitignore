@@ -1,6 +1,8 @@
 # Raw satellite data - too large for GitHub (regenerate by following data/raw/README.md)
 data/raw/sentinel2_prefire/
 data/raw/sentinel2_postfire/
+data/raw/sentinel2_prefire_vodice/
+data/raw/sentinel2_postfire_vodice/
 *.SAFE/
 *.jp2
 *.jp2.aux.xml
